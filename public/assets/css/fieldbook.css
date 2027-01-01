@@ -108,6 +108,22 @@ body.v3 .guide-crumbs .back-breadcrumb { margin:0; font:inherit; letter-spacing:
 
 body.v3 .directory-controls[hidden] { display:none; }
 
+/* The arrow stands in the corner of the card: the line beside it ends before it. */
+body.v3 .age-option small { padding-right:1.75rem; }
+
+/* "Solve a stain" on one line on phones. The arrow is decoration and goes first where the line gets short. */
+body.v3 .nav-action { white-space:nowrap; }
+@media(max-width:430px){
+  body.v3 .nav-shell { gap:.5rem; }
+  body.v3 .nav-action { min-height:44px; padding:0 .8rem; gap:.4rem; font-size:11px; }
+}
+@media(max-width:379px){ body.v3 .nav-action span { display:none; } }
+@media(max-width:340px){
+  body.v3 .nav-shell { gap:.25rem; }
+  body.v3 .nav-action { padding:0 .55rem; font-size:10px; }
+  .studio-menu summary { padding:0 .25rem; }
+}
+
 @media (min-width:361px) and (max-width:760px) {
   body.v3 .hero-pitch { display:grid; grid-template-columns:minmax(0,1fr) clamp(64px,16vw,100px); gap:.2rem .65rem; }
   body.v3 .hero-pitch > :is(.v3-kicker,.hero-summary,.studio-quick) { grid-column:1/-1; }
